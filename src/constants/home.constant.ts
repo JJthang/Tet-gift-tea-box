@@ -1,0 +1,111 @@
+import { ifProduct } from "@/types/home.type";
+
+const products: ifProduct[] = [
+  {
+    id: 1,
+    name: "Set Quà Đỏ",
+    category: "set-qua-dac-biet",
+    image: "🎁",
+    price: "899.000đ",
+    desc: "Hộp quà cao cấp với 5 loại trà đặc sản",
+  },
+  {
+    id: 2,
+    name: "Set Quà Vàng",
+    category: "set-qua-dac-biet",
+    image: "🎁",
+    price: "1.299.000đ",
+    desc: "Hộp quà sang trọng với trà hảo hạng",
+  },
+  {
+    id: 3,
+    name: "Set Quà Luxury",
+    category: "set-qua-dac-biet",
+    image: "🎁",
+    price: "1.899.000đ",
+    desc: "Hộp quà đẳng cấp dành cho doanh nghiệp",
+  },
+  {
+    id: 4,
+    name: "Ấm Trà Sứ",
+    category: "am-tra-tu-su",
+    image: "🫖",
+    price: "450.000đ",
+    desc: "Bộ ấm trà gốm sứ Bát Tràng",
+  },
+  {
+    id: 5,
+    name: "Bộ Ấm Trà Cao Cấp",
+    category: "am-tra-tu-su",
+    image: "🫖",
+    price: "850.000đ",
+    desc: "Bộ ấm trà men ngọc cực đẹp",
+  },
+  {
+    id: 6,
+    name: "Set Chén Trà",
+    category: "am-tra-tu-su",
+    image: "🍵",
+    price: "320.000đ",
+    desc: "Bộ 6 chén trà thủ công tinh xảo",
+  },
+  {
+    id: 7,
+    name: "Hộp Quà Tết Mix & Match",
+    category: "hop-qua-tet-mix",
+    image: "🎊",
+    price: "Liên hệ",
+    desc: "Tự chọn trà và phụ kiện theo ý thích",
+  },
+  {
+    id: 8,
+    name: "Combo Trà + Ấm",
+    category: "hop-qua-tet-mix",
+    image: "🎊",
+    price: "1.199.000đ",
+    desc: "Kết hợp trà thượng hạng và bộ ấm đẹp",
+  },
+  {
+    id: 9,
+    name: "Set Trà Văn Hóa",
+    category: "hop-qua-tet-mix",
+    image: "🎊",
+    price: "950.000đ",
+    desc: "Trà Việt kết hợp văn hóa truyền thống",
+  },
+  {
+    id: 10,
+    name: "Hộp Trà Sen",
+    category: "set-an-va-tra",
+    image: "🌸",
+    price: "680.000đ",
+    desc: "Trà sen Tây Hồ thơm ngát hương sen",
+  },
+  {
+    id: 11,
+    name: "Hộp Trà Ô Long",
+    category: "set-an-va-tra",
+    image: "🍃",
+    price: "590.000đ",
+    desc: "Trà Ô Long núi cao thơm dịu",
+  },
+  {
+    id: 12,
+    name: "Hộp Trà Phổ Nhĩ",
+    category: "set-an-va-tra",
+    image: "🍂",
+    price: "750.000đ",
+    desc: "Trà Phổ Nhĩ 10 năm tuổi cao cấp",
+  },
+];
+
+const partners = [
+  "🏢 Viettel",
+  "🏢 Vingroup",
+  "🏢 FPT",
+  "🏢 BIDV",
+  "🏢 Vietcombank",
+  "🏢 Masan",
+];
+
+export { partners, products };
